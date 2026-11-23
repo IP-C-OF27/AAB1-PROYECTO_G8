@@ -1,7 +1,7 @@
 import java.util.Scanner;
 public class Sistema_Habitos_saludables {
     public static void main(String[] args) {
-        double metaAgua, metasueno, metaAct, agua, sueno, actividad, totalAgua, totalSueno, totalAct, promSueno, porcentaje;
+        double metaAgua, metaSueno, metaAct, agua, sueno, actividad, totalAgua, totalSueno, totalAct, promSueno, porcentaje;
         int cumpleAgua, cumpleSueno, cumpleAct, cumpleTodas, totalCumplidas, dia;
         totalAgua=0;
         totalSueno=0;
@@ -12,10 +12,24 @@ public class Sistema_Habitos_saludables {
         cumpleTodas=0;
         dia=1;
         Scanner tcl = new Scanner(System.in);
-        System.out.print("Ingrese la meta diaria de agua en litros");
+        System.out.print("Ingrese la meta diaria de agua en litros: ");
         metaAgua=tcl.nextDouble();
-        
-        
+        while (metaAgua<0){
+            System.out.print("Ingrese una cantidad positiva: ");
+            metaAgua=tcl.nextDouble();
+        }
+        System.out.print("Ingrese la meta diaria de sueño en horas: ");
+        metaSueno=tcl.nextDouble();
+        while (metaSueno<0 || metaSueno>24){
+            System.out.print("Ingrese las horas entre 0 y 24 horas: ");
+            metaSueno=tcl.nextDouble();
+        }
+        System.out.print("Ingrese la meta diaria de actividad fisica en minutos: ");
+        metaAct=tcl.nextDouble();
+        while (metaAct<0 || metaAct>1440){
+            System.out.print("Valor no valido, ingrese entre 0 y 1440 min: ");
+            metaAct=tcl.nextDouble();
+        }
             
         
     }
