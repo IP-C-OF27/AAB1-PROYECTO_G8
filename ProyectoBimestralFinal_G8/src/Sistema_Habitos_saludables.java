@@ -34,8 +34,20 @@ public class Sistema_Habitos_saludables {
             System.out.print("Ingrese el consumo de agua en litros: ");
             agua=tcl.nextDouble();
             while (agua<0){
-            System.out.print("No se permiten cantidadades negativas,vuelva a intentar: ");
-            agua=tcl.nextDouble();
+                System.out.print("No se permiten cantidadades negativas,vuelva a intentar: ");
+                agua=tcl.nextDouble();
+            }
+            System.out.print("Ingrese las horas de sueño: ");
+            sueno=tcl.nextDouble();
+            while (sueno<0 || sueno>24){
+                System.out.print("ERROR, ingrese entre 0 y 24 horas: ");
+                sueno=tcl.nextDouble();
+            }
+            System.out.print("Ingrese los minutos de actividad fisica realizada: ");
+            actividad=tcl.nextDouble();
+            while (actividad<0 || actividad>1440){
+                System.out.print("ERROR, ingrese entre 0 y 1440 minutos: ");
+                actividad=tcl.nextDouble();
             }
             
         }
