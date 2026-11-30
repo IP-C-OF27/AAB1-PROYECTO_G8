@@ -20,7 +20,7 @@ public class Sistema_Habitos_saludables {
         System.out.print("Ingrese la meta diaria de sueño en horas: ");
         metaSueno=tcl.nextDouble();
         while (metaSueno<0 || metaSueno>24){
-            System.out.print("Ingrese las horas entre 0 y 24 horas: ");
+            System.out.print("Ingrese entre 0 y 24 horas: ");
             metaSueno=tcl.nextDouble();
         }
         System.out.print("Ingrese la meta diaria de actividad fisica en minutos: ");
@@ -30,7 +30,13 @@ public class Sistema_Habitos_saludables {
             metaAct=tcl.nextDouble();
         }
         for (dia=1; dia<=7; dia++){
-            
+            System.out.println("Dia " + dia + ":" );
+            System.out.print("Ingrese el consumo de agua en litros: ");
+            agua=tcl.nextDouble();
+            while (agua<0){
+            System.out.print("No se permiten cantidadades negativas,vuelva a intentar: ");
+            agua=tcl.nextDouble();
+            }
             
         }
             
