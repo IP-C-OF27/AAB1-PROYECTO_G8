@@ -65,13 +65,13 @@ public class Sistema_Habitos_saludables {
         totalCumplidas = cumpleAgua + cumpleSueno + cumpleAct;
         porcentaje = (totalCumplidas/21)*100;
         System.out.println("Resumen Semanal");
-        System.out.println("El promedio diario de sueño es: " + totalAgua + "litros");
-        System.out.println("El promedio diario de sueño es: " + promSueno + "horas");
-        System.out.println("El total de actividad fisica es: " + totalAct + "minutos");
-        System.out.println("Los dias en que cumplio la meta de hidratacion es: " + cumpleAgua + "dias");
-        System.out.println("Los dias en que cumplio la meta de descanso es: " + cumpleSueno + "dias");
-        System.out.println("Los dias en que cumplio la meta de actividad fisica es: " + cumpleAct + "dias");
-        System.out.println("Los dias en que cumplio las tres metas es: " + cumpleTodas + "dias");
-        System.out.println("El porcetnaje genral del cumplimiento de sus actividades es: " + porcentaje + "%");
+        System.out.println("El promedio diario de hidratación es: " + totalAgua + " litros");
+        System.out.printf("El promedio diario de sueño es: %.2f horas%n", promSueno);
+        System.out.println("El total de actividad fisica es: " + totalAct + " minutos");
+        System.out.println("Los dias en que cumplio la meta de hidratacion es: " + cumpleAgua + " dias");
+        System.out.println("Los dias en que cumplio la meta de descanso es: " + cumpleSueno + " dias");
+        System.out.println("Los dias en que cumplio la meta de actividad fisica es: " + cumpleAct + " dias");
+        System.out.println("Los dias en que cumplio las tres metas es: " + cumpleTodas + " dias");
+        System.out.printf("El porcentaje general del cumplimiento de sus actividades es: %.2f %% %n", porcentaje);
     }
 }
