@@ -49,10 +49,29 @@ public class Sistema_Habitos_saludables {
                 System.out.print("ERROR, ingrese entre 0 y 1440 minutos: ");
                 actividad=tcl.nextDouble();
             }
-            
+            totalAgua += agua;
+            totalSueno += sueno;
+            totalAct += actividad;
+            if (agua >= metaAgua)
+                cumpleAgua++;
+            if (sueno >= metaSueno)
+                cumpleSueno++;
+            if (actividad >= metaAct)
+                cumpleAct++;
+            if (agua >= metaAgua && sueno >= metaSueno && actividad >= metaAct);
+            cumpleTodas++;
         }
-            
-        
+        promSueno = totalSueno/7;
+        totalCumplidas = cumpleAgua + cumpleSueno + cumpleAct;
+        porcentaje = (totalCumplidas/21)*100;
+        System.out.println("Resumen Semanal");
+        System.out.println("El promedio diario de sueño es: " + totalAgua + "litros");
+        System.out.println("El promedio diario de sueño es: " + promSueno + "horas");
+        System.out.println("El total de actividad fisica es: " + totalAct + "minutos");
+        System.out.println("Los dias en que cumplio la meta de hidratacion es: " + cumpleAgua + "dias");
+        System.out.println("Los dias en que cumplio la meta de descanso es: " + cumpleSueno + "dias");
+        System.out.println("Los dias en que cumplio la meta de actividad fisica es: " + cumpleAct + "dias");
+        System.out.println("Los dias en que cumplio las tres metas es: " + cumpleTodas + "dias");
+        System.out.println("El porcetnaje genral del cumplimiento de sus actividades es: " + porcentaje + "%");
     }
-    
 }
