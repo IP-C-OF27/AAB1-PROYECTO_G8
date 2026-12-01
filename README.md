@@ -59,24 +59,6 @@ La aplicación debe validar cantidades no negativas y evitar que las horas de su
 
 ---
 
-### Resultados esperados
-
-1. Cantidad total de movimientos económicos registrados.
-2. Total de ingresos.
-3. Total de gastos.
-4. Total de gastos por cada categoría.
-5. Balance económico final (ingresos menos gastos).
-6. Porcentaje de ingresos utilizado en gastos.
-7. Dinero disponible para ahorro (cero cuando el balance sea negativo).
-8. Diferencia entre el ahorro disponible y la meta establecida.
-9. Valoración del cumplimiento de la meta.
-
-Se deben validar las opciones y los valores económicos, que deben ser mayores que cero. Si no se registran ingresos, el programa debe evitar divisiones entre cero y presentar un resultado coherente. También debe contemplar el caso de finalizar sin movimientos.
-
-**Propósito social:** Fortalecer la organización de los recursos económicos y promover hábitos de planificación financiera.
-
----
-
 ## Entregables
 
 | N.º | Entregable | Asignatura |
